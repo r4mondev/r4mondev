@@ -1,17 +1,19 @@
-![r4mondev · Desenvolvimento web](./capa.svg)
+![r4mondev · Software Developer](./cover.svg)
 
-Sou o **Ramon**, de Belo Horizonte. Gosto de criar mapas para responder a perguntas que ficam difíceis de resolver em uma planilha, como *“Qual é o polo mais perto de mim?”*
+## Hi, I'm Ramon
 
-### SOMA · Saúde em Contagem
+I'm a developer from Brazil. Some of my projects start with a task I'm tired of repeating. Others start with a game mechanic I want to try. I enjoy working on everything from the first sketch of an interface to the database queries behind it.
 
-Desenvolvi o [mapa público do SOMA](https://soma-mg.pages.dev/) para facilitar a busca por polos de atendimento em Contagem. Você pode pesquisar por endereço, selecionar um dos oito distritos na legenda e consultar os serviços de cada polo.
+### Selected projects
 
-### Projetos para explorar
+- **[Contact Book](https://cadastro-de-cliente-fawn.vercel.app/)** — A browser app with instant search, favorites, and JSON export. [Source](https://github.com/r4mondev/cadastro-de-cliente)
+- **[User Registry](https://github.com/r4mondev/bancodedados)** — A command-line project in C that stores and retrieves records from local files.
+- **[SOMA](https://soma-mg.pages.dev/)** — A public directory that helps people find health services in Contagem, Brazil.
+- **[Kimchi Delícia](https://kimchi-delicia-loja.vercel.app/)** — A responsive Korean food storefront and menu. [Source](https://github.com/r4mondev/kimchi-delicia-loja)
+- **[Persona 3 Reload](https://persona-3-reload-xi.vercel.app/)** — A fan page with a screenshot gallery. [Source](https://github.com/r4mondev/Persona-3-Reload)
 
-| Demonstração | O que experimentar | Código |
-| --- | --- | --- |
-| [Agenda de Contatos](https://cadastro-de-cliente-fawn.vercel.app/) | Marque um contato como favorito e exporte a lista em JSON. | [JavaScript](https://github.com/r4mondev/cadastro-de-cliente) |
-| [Kimchi Delícia](https://kimchi-delicia-loja.vercel.app/) | Navegue pelo catálogo e pelo cardápio de pratos coreanos. | [HTML e CSS](https://github.com/r4mondev/kimchi-delicia-loja) |
-| [Persona 3 Reload](https://persona-3-reload-xi.vercel.app/) | Explore a galeria de uma página de fã dedicada ao jogo. | [HTML e CSS](https://github.com/r4mondev/Persona-3-Reload) |
+### Tools I use
 
-**Ferramentas que uso**  ·  Vue  ·  TypeScript  ·  PostgreSQL  ·  Supabase  ·  Cloudflare Pages
+**Languages** · TypeScript, JavaScript, C, SQL  
+**Web** · Vue, HTML, CSS  
+**Data and deployment** · PostgreSQL, Supabase, Cloudflare Pages, Vercel

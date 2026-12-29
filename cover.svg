@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 266" width="1200" height="266" role="img" aria-labelledby="title description">
+  <title id="title">r4mondev · Software Developer</title>
+  <desc id="description">Orange and violet building blocks arranged into a three-dimensional cube.</desc>
+  <defs>
+    <radialGradient id="background" cx=".75" cy=".5" r=".6" gradientTransform="translate(0 -0.45) scale(1 1.9)">
+      <stop stop-color="#312857"/><stop offset=".52" stop-color="#19182f"/><stop offset="1" stop-color="#10111b"/>
+    </radialGradient>
+    <linearGradient id="fade"><stop offset=".29" stop-color="black"/><stop offset=".58" stop-color="white"/><stop offset="1" stop-color="white"/></linearGradient>
+    <pattern id="grid" x="20" y="18" width="76" height="38" patternUnits="userSpaceOnUse">
+      <path d="M0 0L76 38M0 38L76 0" fill="none" stroke="#b7b7ff" opacity=".115"/>
+    </pattern>
+    <mask id="side"><rect width="1200" height="266" fill="url(#fade)"/></mask>
+    <clipPath id="edge"><rect width="1200" height="266" rx="22"/></clipPath>
+    <linearGradient id="top0" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#a7a3de"/><stop offset="1" stop-color="#57568e"/></linearGradient>
+    <linearGradient id="left0" x1="0" y1="0" x2=".4" y2="1"><stop stop-color="#57568e"/><stop offset="1" stop-color="#292b4a"/></linearGradient>
+    <linearGradient id="right0" x1=".4" y1="0" x2=".65" y2="1"><stop stop-color="#292b4a"/><stop offset="1" stop-color="#353552"/></linearGradient>
+    <g id="b0" stroke-linejoin="round" stroke-width="1.4">
+      <path d="M0-16L32 0 0 16-32 0Z" fill="url(#top0)" stroke="url(#top0)"/>
+      <path d="M-32 0L0 16V52L-32 36Z" fill="url(#left0)" stroke="url(#left0)"/>
+      <path d="M0 16L32 0V36L0 52Z" fill="url(#right0)" stroke="url(#right0)"/>
+      <path d="M-31 0L0 15.8 31 0M0 16V51" stroke="white" opacity=".28" fill="none" stroke-width="1"/>
+    </g>
+    <linearGradient id="top1" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#656887"/><stop offset="1" stop-color="#404462"/></linearGradient>
+    <linearGradient id="left1" x1="0" y1="0" x2=".4" y2="1"><stop stop-color="#404462"/><stop offset="1" stop-color="#292941"/></linearGradient>
+    <linearGradient id="right1" x1=".4" y1="0" x2=".65" y2="1"><stop stop-color="#292941"/><stop offset="1" stop-color="#222640"/></linearGradient>
+    <g id="b1" stroke-linejoin="round" stroke-width="1.4">
+      <path d="M0-16L32 0 0 16-32 0Z" fill="url(#top1)" stroke="url(#top1)"/>
+      <path d="M-32 0L0 16V52L-32 36Z" fill="url(#left1)" stroke="url(#left1)"/>
+      <path d="M0 16L32 0V36L0 52Z" fill="url(#right1)" stroke="url(#right1)"/>
+      <path d="M-31 0L0 15.8 31 0M0 16V51" stroke="white" opacity=".28" fill="none" stroke-width="1"/>
+    </g>
+    <linearGradient id="top2" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#dfcaff"/><stop offset="1" stop-color="#a488fd"/></linearGradient>
+    <linearGradient id="left2" x1="0" y1="0" x2=".4" y2="1"><stop stop-color="#a488fd"/><stop offset="1" stop-color="#5740a6"/></linearGradient>
+    <linearGradient id="right2" x1=".4" y1="0" x2=".65" y2="1"><stop stop-color="#5740a6"/><stop offset="1" stop-color="#6948b0"/></linearGradient>
+    <g id="b2" stroke-linejoin="round" stroke-width="1.4">
+      <path d="M0-16L32 0 0 16-32 0Z" fill="url(#top2)" stroke="url(#top2)"/>
+      <path d="M-32 0L0 16V52L-32 36Z" fill="url(#left2)" stroke="url(#left2)"/>
+      <path d="M0 16L32 0V36L0 52Z" fill="url(#right2)" stroke="url(#right2)"/>
+      <path d="M-31 0L0 15.8 31 0M0 16V51" stroke="white" opacity=".28" fill="none" stroke-width="1"/>
+    </g>
+    <linearGradient id="top3" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#ffcc83"/><stop offset="1" stop-color="#ff874e"/></linearGradient>
+    <linearGradient id="left3" x1="0" y1="0" x2=".4" y2="1"><stop stop-color="#ff874e"/><stop offset="1" stop-color="#eb552d"/></linearGradient>
+    <linearGradient id="right3" x1=".4" y1="0" x2=".65" y2="1"><stop stop-color="#eb552d"/><stop offset="1" stop-color="#b63121"/></linearGradient>
+    <g id="b3" stroke-linejoin="round" stroke-width="1.4">
+      <path d="M0-16L32 0 0 16-32 0Z" fill="url(#top3)" stroke="url(#top3)"/>
+      <path d="M-32 0L0 16V52L-32 36Z" fill="url(#left3)" stroke="url(#left3)"/>
+      <path d="M0 16L32 0V36L0 52Z" fill="url(#right3)" stroke="url(#right3)"/>
+      <path d="M-31 0L0 15.8 31 0M0 16V51" stroke="white" opacity=".28" fill="none" stroke-width="1"/>
+    </g>
+    <linearGradient id="top4" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#b9a3ff"/><stop offset="1" stop-color="#8362dd"/></linearGradient>
+    <linearGradient id="left4" x1="0" y1="0" x2=".4" y2="1"><stop stop-color="#8362dd"/><stop offset="1" stop-color="#533ead"/></linearGradient>
+    <linearGradient id="right4" x1=".4" y1="0" x2=".65" y2="1"><stop stop-color="#533ead"/><stop offset="1" stop-color="#4b3e86"/></linearGradient>
+    <g id="b4" stroke-linejoin="round" stroke-width="1.4">
+      <path d="M0-16L32 0 0 16-32 0Z" fill="url(#top4)" stroke="url(#top4)"/>
+      <path d="M-32 0L0 16V52L-32 36Z" fill="url(#left4)" stroke="url(#left4)"/>
+      <path d="M0 16L32 0V36L0 52Z" fill="url(#right4)" stroke="url(#right4)"/>
+      <path d="M-31 0L0 15.8 31 0M0 16V51" stroke="white" opacity=".28" fill="none" stroke-width="1"/>
+    </g>
+    <linearGradient id="top5" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#fffdf5"/><stop offset="1" stop-color="#cecedc"/></linearGradient>
+    <linearGradient id="left5" x1="0" y1="0" x2=".4" y2="1"><stop stop-color="#cecedc"/><stop offset="1" stop-color="#8e8da3"/></linearGradient>
+    <linearGradient id="right5" x1=".4" y1="0" x2=".65" y2="1"><stop stop-color="#8e8da3"/><stop offset="1" stop-color="#39394b"/></linearGradient>
+    <g id="b5" stroke-linejoin="round" stroke-width="1.4">
+      <path d="M0-16L32 0 0 16-32 0Z" fill="url(#top5)" stroke="url(#top5)"/>
+      <path d="M-32 0L0 16V52L-32 36Z" fill="url(#left5)" stroke="url(#left5)"/>
+      <path d="M0 16L32 0V36L0 52Z" fill="url(#right5)" stroke="url(#right5)"/>
+      <path d="M-31 0L0 15.8 31 0M0 16V51" stroke="white" opacity=".28" fill="none" stroke-width="1"/>
+    </g>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="1200" height="266" fill="url(#background)"/>
+    <rect width="1200" height="266" fill="url(#grid)" mask="url(#side)"/>
+    <g stroke="#cbbafd" stroke-width="1.7" opacity=".6"><path d="M602 62h10m-5 -5v10"/><path d="M1101 202h10m-5 -5v10"/><path d="M713 206h10m-5 -5v10"/><path d="M1002 42h10m-5 -5v10"/><path d="M537 180h10m-5 -5v10"/><path d="M1145 89h10m-5 -5v10"/></g>
+    <use xlink:href="#b1" transform="translate(894 113) translate(0 4) scale(1)" />
+    <use xlink:href="#b1" transform="translate(894 113) translate(-38 23) scale(1)" />
+    <use xlink:href="#b0" transform="translate(894 113) translate(38 23) scale(1)" />
+    <use xlink:href="#b0" transform="translate(894 113) translate(-76 42) scale(1)" />
+    <use xlink:href="#b0" transform="translate(894 113) translate(0 42) scale(1)" />
+    <use xlink:href="#b1" transform="translate(894 113) translate(76 42) scale(1)" />
+    <use xlink:href="#b3" transform="translate(894 113) translate(-38 61) scale(1)" />
+    <use xlink:href="#b1" transform="translate(894 113) translate(38 61) scale(1)" />
+    <use xlink:href="#b0" transform="translate(894 113) translate(0 80) scale(1)" />
+    <use xlink:href="#b1" transform="translate(894 113) translate(0 -38) scale(1)" />
+    <use xlink:href="#b2" transform="translate(894 113) translate(-38 -19) scale(1)" />
+    <use xlink:href="#b0" transform="translate(894 113) translate(38 -19) scale(1)" />
+    <use xlink:href="#b1" transform="translate(894 113) translate(-76 0) scale(1)" />
+    <use xlink:href="#b3" transform="translate(894 113) translate(0 0) scale(1)" />
+    <use xlink:href="#b3" transform="translate(894 113) translate(76 0) scale(1)" />
+    <use xlink:href="#b2" transform="translate(894 113) translate(-38 19) scale(1)" />
+    <use xlink:href="#b4" transform="translate(894 113) translate(38 19) scale(1)" />
+    <use xlink:href="#b1" transform="translate(894 113) translate(0 38) scale(1)" />
+    <use xlink:href="#b1" transform="translate(894 113) translate(-38 -61) scale(1)" />
+    <use xlink:href="#b0" transform="translate(894 113) translate(38 -61) scale(1)" />
+    <use xlink:href="#b4" transform="translate(894 113) translate(-86 -51) scale(1)" />
+    <use xlink:href="#b2" transform="translate(894 113) translate(0 -42) scale(1)" />
+    <use xlink:href="#b2" transform="translate(894 113) translate(87 -44) scale(1)" />
+    <use xlink:href="#b5" transform="translate(894 113) translate(-38 -23) scale(1)" />
+    <use xlink:href="#b0" transform="translate(894 113) translate(38 -23) scale(1)" />
+    <use xlink:href="#b3" transform="translate(894 113) translate(0 -9) scale(1)" />
+    <use xlink:href="#b3" transform="translate(894 113) translate(-172 -27) scale(0.49)" />
+    <use xlink:href="#b0" transform="translate(894 113) translate(-142 51) scale(0.56)" />
+    <use xlink:href="#b0" transform="translate(894 113) translate(157 -28) scale(0.53)" />
+    <use xlink:href="#b2" transform="translate(894 113) translate(193 34) scale(0.66)" />
+    <use xlink:href="#b3" transform="translate(894 113) translate(129 88) scale(0.28)" />
+    <use xlink:href="#b4" transform="translate(894 113) translate(-165 -80) scale(0.23)" />
+    <use xlink:href="#b4" transform="translate(894 113) translate(-212 43) scale(0.2)" />
+    <use xlink:href="#b3" transform="translate(894 113) translate(48 -93) scale(0.29)" />
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="56" y="141" fill="#faf9ff" font-size="111" font-weight="700" letter-spacing="-4.5">r<tspan fill="#ff905c">4</tspan>mondev</text>
+      <text x="62" y="203" fill="#d1cced" font-size="35" letter-spacing="1">Software Developer</text>
+    </g>
+  </g>
+</svg>
